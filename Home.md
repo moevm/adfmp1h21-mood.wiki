@@ -1,5 +1,5 @@
 # Prototype
-![](https://github.com/moevm/adfmp1h21-mood/blob/main/doc/arrow%20prototype.png)
+![](https://github.com/moevm/adfmp1h21-mood/blob/main/doc/arrowprototype.png)
 # Use case
 ### Сценарий использования - «Заполнения дневника настроений»:
 ### Действующее лицо: Пользователь
